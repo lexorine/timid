@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797673438,
-        "narHash": "sha256-NTmkjpup85jXgFKsUopLzJFRZNrw22QetWrzZMI0/zw=",
+        "lastModified": 1797760153,
+        "narHash": "sha256-1q0M6YRQZuhHITbScY8jGBb4IeZHey8iPsdZIyMYKhU=",
         "owner": "kcalvelli",
         "repo": "brave-browser-previews",
-        "rev": "0aabb450766123f503709dd213d3e1c54a17545d",
+        "rev": "9633aa7f5b6c87f71ec4023d976bf78822a527c5",
         "type": "github"
       },
       "original": {
